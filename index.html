@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Axborot Texnologiyalari - Test</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>📚 Axborot Texnologiyalari Testi</h1>
+  <p>4-semestr | Qayta o'qish yakuniy nazorat</p>
+</div>
+
+<div class="variant-selector" id="variantSelector"></div>
+
+<div class="progress-bar">
+  <div class="progress-fill" id="progressFill" style="width:0%"></div>
+</div>
+
+<div class="stats-bar">
+  <div class="stat">
+    <div class="label">Savollar</div>
+    <div class="value total" id="statTotal">25</div>
+  </div>
+  <div class="stat">
+    <div class="label">To'g'ri</div>
+    <div class="value correct" id="statCorrect">0</div>
+  </div>
+  <div class="stat">
+    <div class="label">Xato</div>
+    <div class="value wrong" id="statWrong">0</div>
+  </div>
+  <div class="stat">
+    <div class="label">Ball</div>
+    <div class="value total" id="statScore">0%</div>
+  </div>
+</div>
+
+<div class="quiz-container" id="quizContainer"></div>
+
+<div class="finish-screen" id="finishScreen">
+  <div class="score-circle" id="scoreCircle"></div>
+  <div class="finish-title" id="finishTitle"></div>
+  <div class="finish-details" id="finishDetails"></div>
+  <button class="reset-btn" onclick="resetQuiz()">🔄 Qayta boshlash</button>
+</div>
+<script src="app.js"></script>
+
+</body>
+</html>
